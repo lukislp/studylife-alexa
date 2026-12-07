@@ -10,6 +10,13 @@
 Alexa Skill backend for [StudyAtrium](https://github.com/lukislp/studylife): voice control for
 the focus timer and study sessions, account-linked to your own StudyAtrium instance.
 
+> [!NOTE]
+> **The published skill runs on [voice-bridge](https://github.com/lukislp/voice-bridge), not on this repo.**
+> The StudyAtrium skill in the Alexa Skills Store ([amazon.de](https://www.amazon.de/dp/B0HV4F63ZV)) is served by
+> voice-bridge, a stateless Go service on AWS Lambda that the publisher runs for every StudyAtrium server.
+> This repo stays public as the self-hosted Python variant: a FastAPI backend with its own OAuth 2.0 server,
+> for running a private skill against your own instance.
+
 ## Status
 
 - `LaunchRequest` - welcome message
